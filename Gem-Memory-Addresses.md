@@ -36,6 +36,181 @@ Camera Zoe
 Zoe to Crawdad
 `0x00071b94   0x08000000`
 
+Individual gem notes:
+Sunrise green gem left of starting pond (2) - 00071b90 -> 0x01
+Sunrise blue gem left and front of start (5) - 00071b90 -> 0x02
+Sunrise red gem left of starting pond (1) - 00071b90 -> 0x04
+Sunrise leftmost green gem on first step in front of start (2) - 00071b90 -> 0x08
+Sunrise basket behind Isabelle (2) - 00071b90 -> 0x10
+Sunrise first basket right and back of start (2) - 00071b90 -> 0x20
+Sunrise green gem left of start (2) - 00071b90 -> 0x40
+Sunrise blue gem right of start (5) - 00071b90 -> 0x80
+
+Sunrise red gem left of start (1) - 00071b91 -> 0x01
+Sunrise basket in front of Isabelle (2) - 00071b91 -> 0x02
+Sunrise leftmost red gem on first step in front of start (1) - 00071b91 -> 0x04
+Sunrise green gem behind Sunny Villa (2) - 00071b91 -> 0x08
+Sunrise basket on ledge by Cloud Spires (5) 00071b91 -> 0x10
+Sunrise red gem on ledge by Cloud Spires (1) - 00071b91 -> 0x20
+Sunrise green gem on ledge by Cloud Spires (2) - 00071b91 -> 0x40
+Sunrise second vase under steps by Hunter (5) - 00071b91 -> 0x80
+
+Sunrise red gem right of Sunny Villa (1) - 00071b92 -> 0x01
+Sunrise rightmost red gem on first step in front of start (1) - 00071b92 -> 0x02
+Sunrise red gem by Isabelle (1) - 00071b92 -> 0x04
+Sunrise second basket on right side second step in front of start (1) - 00071b92 -> 0x08
+Sunrise first basket on right side second step in front of start (2) - 00071b92 -> 0x10
+Sunrise basket left of Zoe by start (2) - 00071b92 -> 0x20
+Sunrise second basket right and back of start (2) - 00071b92 -> 0x40
+Sunrise first vase by Zoe near Molten Crater (10) - 00071b92 -> 0x80
+
+Sunrise red gem on right side of grass by balloon (1) - 00071b93 -> 0x01
+Sunrise red gem behind Sunny Villa to the right (1) - 00071b93 -> 0x02
+Sunrise second vase by Zoe near Molten Crater (10) - 00071b93 -> 0x08
+Sunrise red gem across from cave entrance (1) - 00071b93 -> 0x10
+Sunrise second vase behind Molten Crater (5) - 00071b93 -> 0x20
+Sunrise first vase behind Molten Crater (2) - 00071b93 -> 0x40
+Sunrise second basket behind Molten Crater (2) - 00071b93 -> 0x80
+
+Sunrise basket right of Mushroom Speedway (5) - 00071b94 -> 0x01
+Sunrise blue gem on right side of first step of path to Molten Crater (5) - 00071b94 -> 0x02
+Sunrise first basket on fifth step to Mushroom Speedway (10) - 00071b94 -> 0x04
+Sunrise third red gem behind Molten Crater (1) - 00071b94 -> 0x08
+Sunrise red gem by Hunter near Seashell Shores (1) - 00071b94 -> 0x10
+Sunrise red gem left and back of start (1) - 00071b94 -> 0x20
+Sunrise green gem left and back of start (2) - 00071b94 -> 0x40
+Sunrise green gem by tree in front of Sheila's Alp (2) - 00071b94 -> 0x80
+
+Sunrise blue gem right of cave entrance (5) - 00071b95 -> 0x01
+Sunrise blue gem on second step of path to Molten Crater (5) - 00071b95 -> 0x02
+Sunrise second green gem on cave right side (2) - 00071b95 -> 0x04
+Sunrise red gem at end of cave (1) - 00071b95 -> 0x08
+Sunrise red gem on cave right side (1) - 00071b95 -> 0x10
+Sunrise first vase under steps by Hunter (5) - 00071b95 -> 0x20
+Sunrise second basket around balloon (2) - 00071b95 -> 0x40
+Sunrise second basket in front of start (2) - 00071b95 -> 0x80
+
+Sunrise first basket in front of start (2) - 00071b96 -> 0x01
+Sunrise basket left of starting pond (2) - 00071b96 -> 0x02
+Sunrise first basket around balloon (2) - 00071b96 -> 0x04
+Sunrise second vase around balloon (2) - 00071b96 -> 0x08
+Sunrise third vase around balloon (2) - 00071b96 -> 0x10
+Sunrise green gem around balloon (2) - 00071b96 -> 0x20
+Sunrise second red gem around balloon (1) - 00071b96 -> 0x40
+Sunrise first red gem around balloon (1) - 00071b96 -> 0x80
+
+Sunrise first basket past starting pond (2) - 00071b97 -> 0x01
+Sunrise red gem under Cloud Spires (1) - 00071b97 -> 0x02
+Sunrise red gem on first step right of stream by start (1) - 00071b97 -> 0x04
+Sunrise red gem by tree in front of Sheila's Alp (1) - 00071b97 -> 0x40
+Sunrise second basket past starting pond (2) - 00071b97 -> 0x80
+
+Sunrise red gem past starting pond (1) - 00071b98 -> 0x01
+Sunrise green gem past starting pond (2) - 00071b98 -> 0x02
+Sunrise first red gem right of Sunny Villa (1) - 00071b98 -> 0x04
+Sunrise second red gem right of Sunny Villa (1) - 00071b98 -> 0x08
+Sunrise first vase around balloon (2) - 00071b98 -> 0x10
+Sunrise gold gem on third step to Hunter (10) - 00071b98 -> 0x20
+Sunrise gold gem on cave right side (10) - 00071b98 -> 0x40
+Sunrise second basket on left side of first step of path to Molten Crater (2) - 00071b98 -> 0x80
+
+Sunrise first basket on left side of first step of path to Molten Crater (2) - 00071b99 -> 0x01
+Sunrise red gem on right side of path to Molten Crater (1) - 00071b99 -> 0x02
+Sunrise red gem on first step to Hunter (1) - 00071b99 -> 0x04
+Sunrise red gem under ledge by Cloud Spires (1) - 00071b99 -> 0x08
+Sunrise green gem under ledge by Cloud Spires (2) - 00071b99 -> 0x10
+Sunrise green gem under Cloud Spires (2) - 00071b99 -> 0x20
+Sunrise green gem on second step to Hunter (2) - 00071b99 -> 0x40
+Sunrise basket on steps by Hunter (5) - 00071b99 -> 0x80
+
+Sunrise red gem by Zoe near Molten Crater (1) - 00071b9a -> 0x01
+Sunrise green gem on first step to Mushroom Speedway (2) - 00071b9a -> 0x02
+Sunrise green gem on fourth step to Mushroom Speedway (2) - 00071b9a -> 0x04
+Sunrise green gem on right side of grass by balloon (2) - 00071b9a -> 0x08
+Sunrise red gem in front of balloon (1) - 00071b9a -> 0x10
+Sunrise green gem in front of balloon (2) - 00071b9a -> 0x20
+Sunrise green gem in front of Mushroom Speedway (2) - 00071b9a -> 0x40
+Sunrise blue gem right of Molten Crater (5) - 00071b9a -> 0x80
+
+Sunrise green gem right of Molten Crater (2) - 00071b9b -> 0x01
+Sunrise first red gem behind Molten Crater (1) - 00071b9b -> 0x02
+Sunrise second red gem behind Molten Crater (1) - 00071b9b -> 0x04
+Sunrise blue gem left of Molten Crater (5) - 00071b9b -> 0x08
+Sunrise first underwater vase by path to Mushroom Speedway (10) - 00071b9b -> 0x20
+Sunrise first underwater vase by balloon (10) - 00071b9b -> 0x40
+Sunrise second underwater vase by balloon (2) - 00071b9b -> 0x80
+
+Sunrise underwater vase behind Seashell Shores (1) - 00071b9c -> 0x01
+Sunrise first basket behind Molten Crater (2) - 00071b9c -> 0x02
+Sunrise red gem on left side of path to Molten Crater (1) - 00071b9c -> 0x04
+Sunrise red gem on second step of path to Molten Crater (1) - 00071b9c -> 0x08
+Sunrise basket left of Molten Crater (10) - 00071b9c -> 0x10
+Sunrise second green gem behind Molten Crater (2) - 00071b9c -> 0x20
+Sunrise green gem left of Molten Crater (2) - 00071b9c -> 0x40
+Sunrise underwater red gem behind Seashell Shores (1) - 00071b9c -> 0x40
+
+Sunrise second underwater green gem by Hunter (2) - 00071b9d -> 0x01
+Sunrise underwater blue gem by path to Mushroom Speedway (5) - 00071b9d -> 0x02
+Sunrise underwater blue gem by Bruce (5) - 00071b9d -> 0x04
+Sunrise second basket on first step to Mushroom Speedway (10) - 00071b9d -> 0x08
+Sunrise first basket on first step to Mushroom Speedway (5) - 00071b9d -> 0x10
+Sunrise first underwater green gem by Hunter (2) - 00071b9d -> 0x20
+Sunrise underwater red gem by path to Mushroom Speedway (1) - 00071b9d -> 0x40
+Sunrise underwater red gem by balloon (1) - 00071b9d -> 0x80
+
+Sunrise underwater red gem by Bruce (1) - 00071b9e -> 0x01
+Sunrise underwater green gem near balloon (2) - 00071b9e -> 0x02
+Sunrise underwater green gem behind Seashell Shores (2) - 00071b9e -> 0x04
+Sunrise first basket under cave entrance (1) - 00071b9e -> 0x08
+Sunrise first basket by tree in front of Sheila's Alp (2) - 00071b9e -> 0x10
+Sunrise second basket by tree in front of Sheila's Alp (2) - 00071b9e -> 0x20
+Sunrise green gem next to Cloud Spires (2) - 00071b9e -> 0x40
+Sunrise second basket on cave right side (2) - 00071b9e -> 0x80
+
+Sunrise first green gem behind Molten Crater (2) - 00071b9f -> 0x01
+Sunrise leftmost red gem on second step in front of start (1) - 00071b9f -> 0x08
+Sunrise second basket behind Sunny Villa (10) - 00071b9f -> 0x10
+Sunrise first basket behind Sunny Villa (5) - 00071b9f -> 0x20
+Sunrise second red gem on cave left side (1) - 00071b9f -> 0x40
+Sunrise first basket on cave right side (2) - 00071b9f -> 0x80
+
+Sunrise basket at end of cave (5) - 00071ba0 -> 0x01
+Sunrise red gem left of Sheila's Alp (1) - 00071ba0 -> 0x02
+Sunrise green gem left of Sheila's Alp (2) - 00071ba0 -> 0x04
+Sunrise second basket under cave entrance (1) - 00071ba0 -> 0x08
+Sunrise first green gem at end of cave (2) - 00071ba0 -> 0x10
+Sunrise first red gem on cave left side (1) - 00071ba0 -> 0x20
+Sunrise basket on cave left side (5) - 00071ba0 -> 0x40
+Sunrise first green gem on cave right side (2) - 00071ba0 -> 0x80
+
+Sunrise green gem on cave left side (2) - 00071ba1 -> 0x01
+Sunrise second green gem at end of cave (2) - 00071ba1 -> 0x02
+Sunrise second underwater vase by path to Mushroom Speedway (2) - 00071ba1 -> 0x04
+Sunrise second basket on left side of grass by balloon (5) - 00071ba1 -> 0x08
+Sunrise first basket on left side of grass by balloon (5) - 00071ba1 -> 0x10
+Sunrise red gem on left side of grass by balloon (1) - 00071ba1 -> 0x20
+Sunrise second basket in cave entrance (10) - 00071ba1 -> 0x80
+
+Sunrise first basket in cave entrance (5) - 00071ba2 -> 0x01
+Sunrise second basket on fifth step to Mushroom Speedway (5) - 00071ba2 -> 0x02
+Sunrise red gem by tree across from Mushroom Speedway (1) - 00071ba2 -> 0x04
+Sunrise first vase left of Mushroom Speedway (5) - 00071ba2 -> 0x08
+Sunrise red gem on second step to Mushroom Speedway (1) - 00071ba2 -> 0x10
+Sunrise second vase left of Mushroom Speedway (5) - 00071ba2 -> 0x20
+
+
+UNUSED ADDRESSES/INDICES (0-based): 0 to 141 inclusive
+```
+00071b93 -> 0x04 (26)
+00071b97 -> 0x08 (59)
+00071b97 -> 0x10 (60)
+00071b97 -> 0x20 (61)
+00071b9b -> 0x10 (92)
+00071b9f -> 0x02 (121)
+00071b9f -> 0x04 (122)
+00071ba1 -> 0x40 (134)
+```
+
 
 ## Sunny Villa
 
