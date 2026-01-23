@@ -20,12 +20,16 @@ gem mask
 
 Life bottle by pond
 `0x00071ba0   0x00004000`
+
 Life bottle by Sheila
 `0x00071b90   0x04000000`
+
 First Zoe
 `0x00071b98   0x10000000`
+
 Superfly Zoe
 `0x00071b9c   0x04000000`
+
 Camera Zoe
 `0x00071b94   0x10000000`
 
