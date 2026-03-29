@@ -270,7 +270,7 @@ Gems after Moneybags
 0x00071bd0   0x0001ff05   11
 0x00071bd4   0x3c3f9ff8   21
 0x00071bd8   0x0016de00    9    (0x00001000 falls to level start in easy mode)
-0x00071bdc   0xffff2416   21
+0x00071bdc   0xffff8416   21
 0x00071be0   0x00feffff   23   -> 148 (this does not match the total on the community spreadsheet!)
 ```
 
