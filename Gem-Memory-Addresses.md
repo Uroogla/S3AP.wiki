@@ -262,7 +262,7 @@ Gems before Moneybags
 0x00071bd0   0xfffe00f8   20
 0x00071bd4   0xc3c06007   11
 0x00071bd8   0xf7e821ff   21
-0x00071bdc   0x0000dbe9   11
+0x00071bdc   0x00007be9   11
 ```
 
 Gems after Moneybags
