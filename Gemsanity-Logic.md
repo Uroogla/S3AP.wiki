@@ -100,7 +100,7 @@ Cloud Spires: Gem 95 requires access beyond Moneybags.
 Cloud Spires: Gem 96 requires access beyond Moneybags.
 Cloud Spires: Gem 98 requires access beyond Moneybags.
 Cloud Spires: Gem 104 requires access beyond Moneybags.
-Cloud Spires: Gem 107 requires access beyond Moneybags.
+Cloud Spires: Gem 109 requires access beyond Moneybags.
 Cloud Spires: Gem 110 requires access beyond Moneybags.
 Cloud Spires: Gem 111 requires access beyond Moneybags.
 Cloud Spires: Gem 112 requires access beyond Moneybags.
