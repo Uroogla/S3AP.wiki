@@ -55,134 +55,7 @@ Sunny Villa: Gem 151 requires Sheila.
 Sunny Villa: Gem 152 requires Sheila.
 Sunny Villa: Gem 153 requires Sheila.
 Sunny Villa: Gem 154 requires Sheila.
-Cloud Spires: Gem 1 requires access beyond Moneybags.
-Cloud Spires: Gem 2 requires access beyond Moneybags.
-Cloud Spires: Gem 8 requires access beyond Moneybags.
-Cloud Spires: Gem 9 requires access beyond Moneybags.
-Cloud Spires: Gem 10 requires access beyond Moneybags.
-Cloud Spires: Gem 11 requires access beyond Moneybags.
-Cloud Spires: Gem 12 requires access beyond Moneybags.
-Cloud Spires: Gem 13 requires access beyond Moneybags.
-Cloud Spires: Gem 14 requires access beyond Moneybags.
-Cloud Spires: Gem 15 requires access beyond Moneybags.
-Cloud Spires: Gem 16 requires access beyond Moneybags.
-Cloud Spires: Gem 35 requires access beyond Moneybags.
-Cloud Spires: Gem 36 requires access beyond Moneybags.
-Cloud Spires: Gem 37 requires access beyond Moneybags.
-Cloud Spires: Gem 38 requires access beyond Moneybags.
-Cloud Spires: Gem 39 requires access beyond Moneybags.
-Cloud Spires: Gem 40 requires access beyond Moneybags.
-Cloud Spires: Gem 41 requires access beyond Moneybags.
-Cloud Spires: Gem 42 requires access beyond Moneybags.
-Cloud Spires: Gem 43 requires access beyond Moneybags.
-Cloud Spires: Gem 44 requires access beyond Moneybags.
-Cloud Spires: Gem 47 requires access beyond Moneybags.
-Cloud Spires: Gem 48 requires access beyond Moneybags.
-Cloud Spires: Gem 49 requires access beyond Moneybags.
-Cloud Spires: Gem 50 requires access beyond Moneybags.
-Cloud Spires: Gem 51 requires access beyond Moneybags.
-Cloud Spires: Gem 52 requires access beyond Moneybags.
-Cloud Spires: Gem 53 requires access beyond Moneybags.
-Cloud Spires: Gem 58 requires access beyond Moneybags.
-Cloud Spires: Gem 59 requires access beyond Moneybags.
-Cloud Spires: Gem 60 requires access beyond Moneybags.
-Cloud Spires: Gem 61 requires access beyond Moneybags.
-Cloud Spires: Gem 73 requires access beyond Moneybags.
-Cloud Spires: Gem 74 requires access beyond Moneybags.
-Cloud Spires: Gem 75 requires access beyond Moneybags.
-Cloud Spires: Gem 76 requires access beyond Moneybags.
-Cloud Spires: Gem 78 requires access beyond Moneybags.
-Cloud Spires: Gem 79 requires access beyond Moneybags.
-Cloud Spires: Gem 80 requires access beyond Moneybags.
-Cloud Spires: Gem 81 requires access beyond Moneybags.
-Cloud Spires: Gem 83 requires access beyond Moneybags.
-Cloud Spires: Gem 95 requires access beyond Moneybags.
-Cloud Spires: Gem 96 requires access beyond Moneybags.
-Cloud Spires: Gem 98 requires access beyond Moneybags.
-Cloud Spires: Gem 104 requires access beyond Moneybags.
-Cloud Spires: Gem 109 requires access beyond Moneybags.
-Cloud Spires: Gem 110 requires access beyond Moneybags.
-Cloud Spires: Gem 111 requires access beyond Moneybags.
-Cloud Spires: Gem 112 requires access beyond Moneybags.
-Cloud Spires: Gem 113 requires access beyond Moneybags.
-Cloud Spires: Gem 114 requires access beyond Moneybags.
-Cloud Spires: Gem 115 requires access beyond Moneybags.
-Cloud Spires: Gem 116 requires access beyond Moneybags.
-Cloud Spires: Gem 117 requires access beyond Moneybags.
-Cloud Spires: Gem 118 requires access beyond Moneybags.
-Cloud Spires: Gem 119 requires access beyond Moneybags.
-Cloud Spires: Gem 120 requires access beyond Moneybags.
-Cloud Spires: Gem 121 requires access beyond Moneybags.
-Cloud Spires: Gem 122 requires access beyond Moneybags.
-Cloud Spires: Gem 123 requires access beyond Moneybags.
-Cloud Spires: Gem 124 requires access beyond Moneybags.
-Cloud Spires: Gem 125 requires access beyond Moneybags.
-Cloud Spires: Gem 126 requires access beyond Moneybags.
-Cloud Spires: Gem 127 requires access beyond Moneybags.
-Cloud Spires: Gem 128 requires access beyond Moneybags.
-Cloud Spires: Gem 129 requires access beyond Moneybags.
-Cloud Spires: Gem 130 requires access beyond Moneybags.
-Cloud Spires: Gem 131 requires access beyond Moneybags.
-Cloud Spires: Gem 132 requires access beyond Moneybags.
-Cloud Spires: Gem 133 requires access beyond Moneybags.
-Cloud Spires: Gem 134 requires access beyond Moneybags.
-Cloud Spires: Gem 135 requires access beyond Moneybags.
-Cloud Spires: Gem 136 requires access beyond Moneybags.
-Cloud Spires: Gem 137 requires access beyond Moneybags.
-Cloud Spires: Gem 138 requires access beyond Moneybags.
-Cloud Spires: Gem 139 requires access beyond Moneybags.
-Cloud Spires: Gem 140 requires access beyond Moneybags.
-Cloud Spires: Gem 141 requires access beyond Moneybags.
-Cloud Spires: Gem 142 requires access beyond Moneybags.
-Cloud Spires: Gem 143 requires access beyond Moneybags.
-Cloud Spires: Gem 144 requires access beyond Moneybags.
-Cloud Spires: Gem 145 requires access beyond Moneybags.
-Cloud Spires: Gem 146 requires access beyond Moneybags.
-Cloud Spires: Gem 147 requires access beyond Moneybags.
-Cloud Spires: Gem 148 requires access beyond Moneybags.
-Molten Crater: Gem 105 requires access beyond Moneybags.
-Molten Crater: Gem 106 requires access beyond Moneybags.
-Molten Crater: Gem 107 requires access beyond Moneybags.
-Molten Crater: Gem 108 requires access beyond Moneybags.
-Molten Crater: Gem 109 requires access beyond Moneybags.
-Molten Crater: Gem 110 requires access beyond Moneybags.
-Molten Crater: Gem 111 requires access beyond Moneybags.
-Molten Crater: Gem 112 requires access beyond Moneybags.
-Molten Crater: Gem 113 requires access beyond Moneybags.
-Molten Crater: Gem 114 requires access beyond Moneybags.
-Molten Crater: Gem 115 requires access beyond Moneybags.
-Molten Crater: Gem 116 requires access beyond Moneybags.
-Molten Crater: Gem 117 requires access beyond Moneybags.
-Molten Crater: Gem 118 requires access beyond Moneybags.
-Molten Crater: Gem 119 requires access beyond Moneybags.
-Molten Crater: Gem 120 requires access beyond Moneybags.
-Molten Crater: Gem 121 requires access beyond Moneybags.
-Molten Crater: Gem 122 requires access beyond Moneybags.
-Molten Crater: Gem 123 requires access beyond Moneybags.
-Molten Crater: Gem 124 requires access beyond Moneybags.
-Molten Crater: Gem 125 requires access beyond Moneybags.
-Molten Crater: Gem 126 requires access beyond Moneybags.
-Molten Crater: Gem 127 requires access beyond Moneybags.
-Molten Crater: Gem 128 requires access beyond Moneybags.
-Molten Crater: Gem 129 requires access beyond Moneybags.
-Molten Crater: Gem 130 requires access beyond Moneybags.
-Molten Crater: Gem 131 requires access beyond Moneybags.
-Molten Crater: Gem 132 requires access beyond Moneybags.
-Molten Crater: Gem 133 requires access beyond Moneybags.
-Molten Crater: Gem 134 requires access beyond Moneybags.
-Molten Crater: Gem 135 requires access beyond Moneybags.
-Molten Crater: Gem 136 requires access beyond Moneybags.
-Molten Crater: Gem 137 requires access beyond Moneybags.
-Molten Crater: Gem 138 requires access beyond Moneybags.
-Molten Crater: Gem 139 requires access beyond Moneybags.
-Molten Crater: Gem 140 requires access beyond Moneybags.
-Molten Crater: Gem 141 requires access beyond Moneybags.
-Molten Crater: Gem 142 requires access beyond Moneybags.
-Molten Crater: Gem 143 requires access beyond Moneybags.
-Molten Crater: Gem 144 requires access beyond Moneybags.
-Molten Crater: Gem 145 requires access beyond Moneybags.
-Molten Crater: Gem 146 requires access beyond Moneybags.
-Molten Crater: Gem 147 requires access beyond Moneybags.
+Sunny Villa: Gem 155 requires Sheila.
 Molten Crater: Gem 74 requires Sgt. Byrd.
 Molten Crater: Gem 75 requires Sgt. Byrd.
 Molten Crater: Gem 76 requires Sgt. Byrd.
@@ -240,12 +113,6 @@ Seashell Shore: Gem 146 requires Sheila.
 Seashell Shore: Gem 147 requires Sheila.
 Seashell Shore: Gem 148 requires Sheila.
 Seashell Shore: Gem 149 requires Sheila.
-Midday Gardens: Gem 103 requires the Fireball powerup.
-Midday Gardens: Gem 119 requires the Fireball powerup.
-Midday Gardens: Gem 120 requires the Fireball powerup.
-Midday Gardens: Gem 121 requires the Fireball powerup.
-Midday Gardens: Gem 122 requires the Fireball powerup.
-Midday Gardens: Gem 123 requires the Fireball powerup.
 Enchanted Towers: Gem 40 requires Sgt. Byrd.
 Enchanted Towers: Gem 41 requires Sgt. Byrd.
 Enchanted Towers: Gem 42 requires Sgt. Byrd.
@@ -265,86 +132,6 @@ Enchanted Towers: Gem 100 requires Sgt. Byrd.
 Enchanted Towers: Gem 101 requires Sgt. Byrd.
 Enchanted Towers: Gem 102 requires Sgt. Byrd.
 Enchanted Towers: Gem 103 requires Sgt. Byrd.
-Spooky Swamp: Gem 17 requires access past Moneybags.
-Spooky Swamp: Gem 18 requires access past Moneybags.
-Spooky Swamp: Gem 19 requires access past Moneybags.
-Spooky Swamp: Gem 20 requires access past Moneybags.
-Spooky Swamp: Gem 23 requires access past Moneybags.
-Spooky Swamp: Gem 24 requires access past Moneybags.
-Spooky Swamp: Gem 25 requires access past Moneybags.
-Spooky Swamp: Gem 35 requires access past Moneybags.
-Spooky Swamp: Gem 36 requires access past Moneybags.
-Spooky Swamp: Gem 43 requires access past Moneybags.
-Spooky Swamp: Gem 46 requires access past Moneybags.
-Spooky Swamp: Gem 47 requires access past Moneybags.
-Spooky Swamp: Gem 48 requires access past Moneybags.
-Spooky Swamp: Gem 49 requires access past Moneybags.
-Spooky Swamp: Gem 51 requires access past Moneybags.
-Spooky Swamp: Gem 53 requires access past Moneybags.
-Spooky Swamp: Gem 54 requires access past Moneybags.
-Spooky Swamp: Gem 55 requires access past Moneybags.
-Spooky Swamp: Gem 56 requires access past Moneybags.
-Spooky Swamp: Gem 57 requires access past Moneybags.
-Spooky Swamp: Gem 58 requires access past Moneybags.
-Spooky Swamp: Gem 79 requires access past Moneybags.
-Spooky Swamp: Gem 80 requires access past Moneybags.
-Spooky Swamp: Gem 81 requires access past Moneybags.
-Spooky Swamp: Gem 82 requires access past Moneybags.
-Spooky Swamp: Gem 83 requires access past Moneybags.
-Spooky Swamp: Gem 98 requires access past Moneybags.
-Spooky Swamp: Gem 99 requires access past Moneybags.
-Spooky Swamp: Gem 100 requires access past Moneybags.
-Spooky Swamp: Gem 101 requires access past Moneybags.
-Spooky Swamp: Gem 102 requires access past Moneybags.
-Spooky Swamp: Gem 103 requires access past Moneybags.
-Spooky Swamp: Gem 104 requires access past Moneybags.
-Spooky Swamp: Gem 105 requires access past Moneybags.
-Spooky Swamp: Gem 106 requires access past Moneybags.
-Spooky Swamp: Gem 107 requires access past Moneybags.
-Spooky Swamp: Gem 108 requires access past Moneybags.
-Spooky Swamp: Gem 109 requires access past Moneybags.
-Spooky Swamp: Gem 110 requires access past Moneybags.
-Spooky Swamp: Gem 111 requires access past Moneybags.
-Spooky Swamp: Gem 112 requires access past Moneybags.
-Spooky Swamp: Gem 113 requires access past Moneybags.
-Spooky Swamp: Gem 114 requires access past Moneybags.
-Spooky Swamp: Gem 115 requires access past Moneybags.
-Spooky Swamp: Gem 116 requires access past Moneybags.
-Spooky Swamp: Gem 117 requires access past Moneybags.
-Spooky Swamp: Gem 118 requires access past Moneybags.
-Spooky Swamp: Gem 119 requires access past Moneybags.
-Spooky Swamp: Gem 120 requires access past Moneybags.
-Spooky Swamp: Gem 121 requires access past Moneybags.
-Spooky Swamp: Gem 122 requires access past Moneybags.
-Spooky Swamp: Gem 123 requires access past Moneybags.
-Spooky Swamp: Gem 124 requires access past Moneybags.
-Spooky Swamp: Gem 125 requires access past Moneybags.
-Spooky Swamp: Gem 126 requires access past Moneybags.
-Spooky Swamp: Gem 127 requires access past Moneybags.
-Spooky Swamp: Gem 128 requires access past Moneybags.
-Spooky Swamp: Gem 129 requires access past Moneybags.
-Spooky Swamp: Gem 130 requires access past Moneybags.
-Spooky Swamp: Gem 131 requires access past Moneybags.
-Spooky Swamp: Gem 132 requires access past Moneybags.
-Spooky Swamp: Gem 133 requires access past Moneybags.
-Spooky Swamp: Gem 134 requires access past Moneybags.
-Spooky Swamp: Gem 135 requires access past Moneybags.
-Spooky Swamp: Gem 136 requires access past Moneybags.
-Spooky Swamp: Gem 137 requires access past Moneybags.
-Spooky Swamp: Gem 138 requires access past Moneybags.
-Spooky Swamp: Gem 139 requires access past Moneybags.
-Spooky Swamp: Gem 140 requires access past Moneybags.
-Spooky Swamp: Gem 141 requires access past Moneybags.
-Spooky Swamp: Gem 142 requires access past Moneybags.
-Spooky Swamp: Gem 143 requires access past Moneybags.
-Spooky Swamp: Gem 144 requires access past Moneybags.
-Spooky Swamp: Gem 145 requires access past Moneybags.
-Spooky Swamp: Gem 146 requires access past Moneybags.
-Spooky Swamp: Gem 147 requires access past Moneybags.
-Spooky Swamp: Gem 148 requires access past Moneybags.
-Spooky Swamp: Gem 149 requires access past Moneybags.
-Spooky Swamp: Gem 150 requires access past Moneybags.
-Spooky Swamp: Gem 151 requires access past Moneybags.
 Bamboo Terrace: Gem 108 requires Bentley.
 Bamboo Terrace: Gem 109 requires Bentley.
 Bamboo Terrace: Gem 110 requires Bentley.
@@ -397,21 +184,6 @@ Bamboo Terrace: Gem 156 requires Bentley.
 Bamboo Terrace: Gem 157 requires Bentley.
 Bamboo Terrace: Gem 158 requires Bentley.
 Bamboo Terrace: Gem 159 requires Bentley.
-Evening Lake: Gem 31 requires the Invincibility powerup.
-Evening Lake: Gem 32 requires the Invincibility powerup.
-Evening Lake: Gem 33 requires the Invincibility powerup.
-Evening Lake: Gem 34 requires the Invincibility powerup.
-Evening Lake: Gem 35 requires the Invincibility powerup.
-Evening Lake: Gem 49 requires the Invincibility powerup.
-Evening Lake: Gem 62 requires the Invincibility powerup.
-Evening Lake: Gem 63 requires the Invincibility powerup.
-Evening Lake: Gem 64 requires the Invincibility powerup.
-Evening Lake: Gem 65 requires the Invincibility powerup.
-Evening Lake: Gem 66 requires the Invincibility powerup.
-Evening Lake: Gem 67 requires the Invincibility powerup.
-Evening Lake: Gem 68 requires the Invincibility powerup.
-Evening Lake: Gem 72 requires the Invincibility powerup.
-Evening Lake: Gem 75 requires the Invincibility powerup.
 Lost Fleet: Gem 187 requires Hunter access (Scorch defeated).
 Lost Fleet: Gem 188 requires Hunter access (Scorch defeated).
 Lost Fleet: Gem 189 requires Hunter access (Scorch defeated).
@@ -487,8 +259,6 @@ Lost Fleet: Gem 156 requires the Invincibility powerup.
 Lost Fleet: Gem 157 requires the Invincibility powerup.
 Lost Fleet: Gem 158 requires the Invincibility powerup.
 Lost Fleet: Gem 159 requires the Invincibility powerup.
-Lost Fleet: Gem 159 requires the Invincibility powerup.
-Lost Fleet: Gem 160 requires the Invincibility powerup.
 Lost Fleet: Gem 160 requires the Invincibility powerup.
 Lost Fleet: Gem 161 requires the Invincibility powerup.
 Lost Fleet: Gem 162 requires the Invincibility powerup.
@@ -561,320 +331,32 @@ Fireworks Factory: Gem 100 requires combo superfly and fireball powerup access.
 Fireworks Factory: Gem 102 requires combo superfly and fireball powerup access.
 Fireworks Factory: Gem 103 requires combo superfly and fireball powerup access.
 Fireworks Factory: Gem 104 requires combo superfly and fireball powerup access.
-Charmed Ridge: Gem 12 requires access past Moneybags.
-Charmed Ridge: Gem 13 requires access past Moneybags.
-Charmed Ridge: Gem 14 requires access past Moneybags.
-Charmed Ridge: Gem 15 requires access past Moneybags.
-Charmed Ridge: Gem 16 requires access past Moneybags.
-Charmed Ridge: Gem 17 requires access past Moneybags.
-Charmed Ridge: Gem 18 requires access past Moneybags.
-Charmed Ridge: Gem 19 requires access past Moneybags.
-Charmed Ridge: Gem 21 requires access past Moneybags.
-Charmed Ridge: Gem 22 requires access past Moneybags.
-Charmed Ridge: Gem 23 requires access past Moneybags.
-Charmed Ridge: Gem 24 requires access past Moneybags.
-Charmed Ridge: Gem 25 requires access past Moneybags.
-Charmed Ridge: Gem 26 requires access past Moneybags.
-Charmed Ridge: Gem 27 requires access past Moneybags.
-Charmed Ridge: Gem 28 requires access past Moneybags.
-Charmed Ridge: Gem 29 requires access past Moneybags.
-Charmed Ridge: Gem 30 requires access past Moneybags.
-Charmed Ridge: Gem 31 requires access past Moneybags.
-Charmed Ridge: Gem 32 requires access past Moneybags.
-Charmed Ridge: Gem 33 requires access past Moneybags.
-Charmed Ridge: Gem 37 requires access past Moneybags.
-Charmed Ridge: Gem 38 requires access past Moneybags.
-Charmed Ridge: Gem 39 requires access past Moneybags.
-Charmed Ridge: Gem 40 requires access past Moneybags.
-Charmed Ridge: Gem 41 requires access past Moneybags.
-Charmed Ridge: Gem 42 requires access past Moneybags.
-Charmed Ridge: Gem 43 requires access past Moneybags.
-Charmed Ridge: Gem 44 requires access past Moneybags.
-Charmed Ridge: Gem 45 requires access past Moneybags.
-Charmed Ridge: Gem 46 requires access past Moneybags.
-Charmed Ridge: Gem 47 requires access past Moneybags.
-Charmed Ridge: Gem 48 requires access past Moneybags.
-Charmed Ridge: Gem 49 requires access past Moneybags.
-Charmed Ridge: Gem 50 requires access past Moneybags.
-Charmed Ridge: Gem 51 requires access past Moneybags.
-Charmed Ridge: Gem 52 requires access past Moneybags.
-Charmed Ridge: Gem 53 requires access past Moneybags.
-Charmed Ridge: Gem 54 requires access past Moneybags.
-Charmed Ridge: Gem 55 requires access past Moneybags.
-Charmed Ridge: Gem 56 requires access past Moneybags.
-Charmed Ridge: Gem 57 requires access past Moneybags.
-Charmed Ridge: Gem 58 requires access past Moneybags.
-Charmed Ridge: Gem 59 requires access past Moneybags.
-Charmed Ridge: Gem 60 requires access past Moneybags.
-Charmed Ridge: Gem 61 requires access past Moneybags.
-Charmed Ridge: Gem 65 requires access past Moneybags.
-Charmed Ridge: Gem 66 requires access past Moneybags.
-Charmed Ridge: Gem 67 requires access past Moneybags.
-Charmed Ridge: Gem 68 requires access past Moneybags.
-Charmed Ridge: Gem 69 requires access past Moneybags.
-Charmed Ridge: Gem 70 requires access past Moneybags.
-Charmed Ridge: Gem 72 requires access past Moneybags.
-Charmed Ridge: Gem 73 requires access past Moneybags.
-Charmed Ridge: Gem 74 requires access past Moneybags.
-Charmed Ridge: Gem 75 requires access past Moneybags.
-Charmed Ridge: Gem 76 requires access past Moneybags.
-Charmed Ridge: Gem 77 requires access past Moneybags.
-Charmed Ridge: Gem 81 requires access past Moneybags.
-Charmed Ridge: Gem 82 requires access past Moneybags.
-Charmed Ridge: Gem 83 requires access past Moneybags.
-Charmed Ridge: Gem 84 requires access past Moneybags.
-Charmed Ridge: Gem 85 requires access past Moneybags.
-Charmed Ridge: Gem 86 requires access past Moneybags.
-Charmed Ridge: Gem 87 requires access past Moneybags.
-Charmed Ridge: Gem 88 requires access past Moneybags.
-Charmed Ridge: Gem 89 requires access past Moneybags.
-Charmed Ridge: Gem 90 requires access past Moneybags.
-Charmed Ridge: Gem 91 requires access past Moneybags.
-Charmed Ridge: Gem 93 requires access past Moneybags.
-Charmed Ridge: Gem 94 requires access past Moneybags.
-Charmed Ridge: Gem 95 requires access past Moneybags.
-Charmed Ridge: Gem 96 requires access past Moneybags.
-Charmed Ridge: Gem 97 requires access past Moneybags.
-Charmed Ridge: Gem 101 requires access past Moneybags.
-Charmed Ridge: Gem 107 requires access past Moneybags.
-Charmed Ridge: Gem 108 requires access past Moneybags.
-Charmed Ridge: Gem 109 requires access past Moneybags and the Fireball powerup.
-Charmed Ridge: Gem 110 requires access past Moneybags and the Fireball powerup.
-Charmed Ridge: Gem 111 requires access past Moneybags.
-Charmed Ridge: Gem 112 requires access past Moneybags.
-Charmed Ridge: Gem 114 requires access past Moneybags.
-Charmed Ridge: Gem 115 requires access past Moneybags.
-Charmed Ridge: Gem 116 requires access past Moneybags.
-Charmed Ridge: Gem 117 requires access past Moneybags.
-Charmed Ridge: Gem 118 requires access past Moneybags.
-Charmed Ridge: Gem 123 requires access past Moneybags.
-Charmed Ridge: Gem 124 requires access past Moneybags.
-Charmed Ridge: Gem 125 requires access past Moneybags.
-Charmed Ridge: Gem 126 requires access past Moneybags.
-Charmed Ridge: Gem 127 requires access past Moneybags.
-Charmed Ridge: Gem 128 requires access past Moneybags.
-Charmed Ridge: Gem 129 requires access past Moneybags.
-Charmed Ridge: Gem 132 requires access past Moneybags.
-Charmed Ridge: Gem 133 requires access past Moneybags.
-Charmed Ridge: Gem 134 requires access past Moneybags.
-Charmed Ridge: Gem 135 requires access past Moneybags.
-Charmed Ridge: Gem 136 requires access past Moneybags.
-Charmed Ridge: Gem 137 requires access past Moneybags.
-Charmed Ridge: Gem 138 requires access past Moneybags.
-Charmed Ridge: Gem 139 requires access past Moneybags.
-Charmed Ridge: Gem 140 requires access past Moneybags.
-Charmed Ridge: Gem 141 requires access past Moneybags.
-Charmed Ridge: Gem 142 requires access past Moneybags.
-Charmed Ridge: Gem 143 requires access past Moneybags.
-Charmed Ridge: Gem 144 requires access past Moneybags.
-Charmed Ridge: Gem 145 requires access past Moneybags.
-Charmed Ridge: Gem 146 requires access past Moneybags.
-Charmed Ridge: Gem 147 requires access past Moneybags.
-Charmed Ridge: Gem 148 requires access past Moneybags.
-Charmed Ridge: Gem 149 requires access past Moneybags.
-Charmed Ridge: Gem 150 requires access past Moneybags.
-Charmed Ridge: Gem 151 requires access past Moneybags.
-Charmed Ridge: Gem 152 requires access past Moneybags.
-Charmed Ridge: Gem 153 requires access past Moneybags.
-Charmed Ridge: Gem 154 requires access past Moneybags.
-Charmed Ridge: Gem 155 requires access past Moneybags.
-Charmed Ridge: Gem 156 requires access past Moneybags.
-Charmed Ridge: Gem 157 requires access past Moneybags.
-Charmed Ridge: Gem 158 requires access past Moneybags.
-Charmed Ridge: Gem 159 requires access past Moneybags.
-Charmed Ridge: Gem 160 requires access past Moneybags.
-Charmed Ridge: Gem 161 requires access past Moneybags.
-Charmed Ridge: Gem 162 requires access past Moneybags.
-Charmed Ridge: Gem 163 requires access past Moneybags.
-Charmed Ridge: Gem 164 requires access past Moneybags.
-Charmed Ridge: Gem 165 requires access past Moneybags.
-Charmed Ridge: Gem 166 requires access past Moneybags.
-Charmed Ridge: Gem 167 requires access past Moneybags.
-Charmed Ridge: Gem 168 requires access past Moneybags.
-Charmed Ridge: Gem 169 requires access past Moneybags.
-Charmed Ridge: Gem 170 requires access past Moneybags.
-Charmed Ridge: Gem 171 requires access past Moneybags.
-Charmed Ridge: Gem 172 requires access past Moneybags.
-Charmed Ridge: Gem 173 requires access past Moneybags.
-Charmed Ridge: Gem 174 requires access past Moneybags.
-Charmed Ridge: Gem 175 requires access past Moneybags.
-Crystal Islands: Gem 9 requires access past Moneybags.
-Crystal Islands: Gem 10 requires access past Moneybags.
-Crystal Islands: Gem 11 requires access past Moneybags.
-Crystal Islands: Gem 12 requires access past Moneybags.
-Crystal Islands: Gem 13 requires access past Moneybags.
-Crystal Islands: Gem 14 requires access past Moneybags.
-Crystal Islands: Gem 15 requires access past Moneybags.
-Crystal Islands: Gem 16 requires access past Moneybags.
-Crystal Islands: Gem 17 requires access past Moneybags.
-Crystal Islands: Gem 18 requires access past Moneybags.
-Crystal Islands: Gem 38 requires access past Moneybags.
-Crystal Islands: Gem 39 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 40 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 41 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 42 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 43 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 44 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 45 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 46 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 47 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 50 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 51 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 52 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 54 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 55 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 56 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 57 requires access past Moneybags.
-Crystal Islands: Gem 58 requires access past Moneybags.
-Crystal Islands: Gem 59 requires access past Moneybags.
-Crystal Islands: Gem 61 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 62 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 63 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 64 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 65 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 66 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 67 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 68 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 69 requires access past Moneybags and the Superfly powerup.
-Crystal Islands: Gem 76 requires access past Moneybags.
-Crystal Islands: Gem 77 requires access past Moneybags.
-Crystal Islands: Gem 81 requires access past Moneybags.
-Crystal Islands: Gem 82 requires access past Moneybags.
-Crystal Islands: Gem 83 requires access past Moneybags.
-Crystal Islands: Gem 84 requires access past Moneybags.
-Crystal Islands: Gem 85 requires access past Moneybags.
-Crystal Islands: Gem 101 requires access past Moneybags.
-Crystal Islands: Gem 133 requires access past Moneybags.
-Crystal Islands: Gem 134 requires access past Moneybags.
-Crystal Islands: Gem 135 requires access past Moneybags.
-Crystal Islands: Gem 136 requires access past Moneybags.
-Crystal Islands: Gem 137 requires access past Moneybags.
-Crystal Islands: Gem 138 requires access past Moneybags.
-Crystal Islands: Gem 139 requires access past Moneybags.
-Crystal Islands: Gem 140 requires access past Moneybags.
-Crystal Islands: Gem 141 requires access past Moneybags.
-Crystal Islands: Gem 142 requires access past Moneybags.
-Crystal Islands: Gem 143 requires access past Moneybags.
-Crystal Islands: Gem 144 requires access past Moneybags.
-Crystal Islands: Gem 145 requires access past Moneybags.
-Crystal Islands: Gem 146 requires access past Moneybags.
-Crystal Islands: Gem 147 requires access past Moneybags.
-Crystal Islands: Gem 148 requires access past Moneybags.
-Crystal Islands: Gem 149 requires access past Moneybags.
-Crystal Islands: Gem 150 requires access past Moneybags.
-Crystal Islands: Gem 151 requires access past Moneybags.
-Crystal Islands: Gem 152 requires access past Moneybags.
-Crystal Islands: Gem 153 requires access past Moneybags.
-Crystal Islands: Gem 154 requires access past Moneybags.
-Crystal Islands: Gem 155 requires access past Moneybags.
-Crystal Islands: Gem 156 requires access past Moneybags.
-Crystal Islands: Gem 157 requires access past Moneybags.
-Crystal Islands: Gem 158 requires access past Moneybags.
-Crystal Islands: Gem 159 requires access past Moneybags.
-Crystal Islands: Gem 160 requires access past Moneybags.
-Crystal Islands: Gem 161 requires access past Moneybags.
-Crystal Islands: Gem 162 requires access past Moneybags.
-Crystal Islands: Gem 163 requires access past Moneybags.
-Crystal Islands: Gem 164 requires access past Moneybags.
-Crystal Islands: Gem 165 requires access past Moneybags.
-Crystal Islands: Gem 166 requires access past Moneybags.
-Crystal Islands: Gem 167 requires access past Moneybags.
-Crystal Islands: Gem 168 requires access past Moneybags.
-Crystal Islands: Gem 169 requires access past Moneybags.
-Crystal Islands: Gem 170 requires access past Moneybags.
-Crystal Islands: Gem 171 requires access past Moneybags.
-Crystal Islands: Gem 172 requires access past Moneybags.
-Crystal Islands: Gem 173 requires access past Moneybags.
-Crystal Islands: Gem 174 requires access past Moneybags.
-Crystal Islands: Gem 175 requires access past Moneybags.
-Crystal Islands: Gem 176 requires access past Moneybags.
-Crystal Islands: Gem 177 requires access past Moneybags.
-Crystal Islands: Gem 178 requires access past Moneybags.
-Crystal Islands: Gem 179 requires access past Moneybags.
-Crystal Islands: Gem 180 requires access past Moneybags.
-Crystal Islands: Gem 181 requires access past Moneybags.
-Crystal Islands: Gem 182 requires access past Moneybags.
-Crystal Islands: Gem 183 requires access past Moneybags.
-Crystal Islands: Gem 184 requires access past Moneybags.
-Crystal Islands: Gem 185 requires access past Moneybags.
-Crystal Islands: Gem 186 requires access past Moneybags.
-Crystal Islands: Gem 187 requires access past Moneybags.
-Crystal Islands: Gem 188 requires access past Moneybags.
-Crystal Islands: Gem 189 requires access past Moneybags.
-Crystal Islands: Gem 190 requires access past Moneybags.
-Crystal Islands: Gem 191 requires access past Moneybags.
-Crystal Islands: Gem 192 requires access past Moneybags.
-Crystal Islands: Gem 193 requires access past Moneybags.
-Crystal Islands: Gem 194 requires access past Moneybags.
-Crystal Islands: Gem 195 requires access past Moneybags.
-Crystal Islands: Gem 196 requires access past Moneybags.
-Crystal Islands: Gem 197 requires access past Moneybags.
-Crystal Islands: Gem 198 requires access past Moneybags.
-Crystal Islands: Gem 199 requires access past Moneybags.
-Crystal Islands: Gem 200 requires access past Moneybags.
-Crystal Islands: Gem 201 requires access past Moneybags.
-Crystal Islands: Gem 202 requires access past Moneybags.
-Crystal Islands: Gem 203 requires access past Moneybags.
-Crystal Islands: Gem 204 requires access past Moneybags.
-Crystal Islands: Gem 205 requires access past Moneybags.
-Desert Ruins: Gem 15 requires access past Moneybags.
-Desert Ruins: Gem 16 requires access past Moneybags.
-Desert Ruins: Gem 17 requires access past Moneybags.
-Desert Ruins: Gem 18 requires access past Moneybags.
-Desert Ruins: Gem 21 requires access past Moneybags.
-Desert Ruins: Gem 39 requires access past Moneybags.
-Desert Ruins: Gem 40 requires access past Moneybags.
-Desert Ruins: Gem 55 requires access past Moneybags.
-Desert Ruins: Gem 58 requires access past Moneybags.
-Desert Ruins: Gem 59 requires access past Moneybags.
-Desert Ruins: Gem 61 requires access past Moneybags.
-Desert Ruins: Gem 64 requires access past Moneybags.
-Desert Ruins: Gem 65 requires access past Moneybags.
-Desert Ruins: Gem 66 requires access past Moneybags.
-Desert Ruins: Gem 67 requires access past Moneybags.
-Desert Ruins: Gem 75 requires access past Moneybags.
-Desert Ruins: Gem 76 requires access past Moneybags.
-Desert Ruins: Gem 82 requires access past Moneybags.
-Desert Ruins: Gem 83 requires access past Moneybags.
-Desert Ruins: Gem 86 requires access past Moneybags.
-Desert Ruins: Gem 87 requires access past Moneybags.
-Desert Ruins: Gem 88 requires access past Moneybags.
-Desert Ruins: Gem 89 requires access past Moneybags.
-Desert Ruins: Gem 90 requires access past Moneybags.
-Desert Ruins: Gem 111 requires access past Moneybags.
-Desert Ruins: Gem 112 requires access past Moneybags.
-Desert Ruins: Gem 113 requires access past Moneybags.
-Desert Ruins: Gem 114 requires access past Moneybags.
-Desert Ruins: Gem 115 requires access past Moneybags.
-Desert Ruins: Gem 116 requires access past Moneybags.
-Desert Ruins: Gem 117 requires access past Moneybags.
-Desert Ruins: Gem 118 requires access past Moneybags.
-Desert Ruins: Gem 119 requires access past Moneybags.
-Desert Ruins: Gem 120 requires access past Moneybags.
-Desert Ruins: Gem 121 requires access past Moneybags.
-Desert Ruins: Gem 122 requires access past Moneybags.
-Desert Ruins: Gem 123 requires access past Moneybags.
-Desert Ruins: Gem 124 requires access past Moneybags.
-Desert Ruins: Gem 125 requires access past Moneybags.
-Desert Ruins: Gem 126 requires access past Moneybags.
-Desert Ruins: Gem 127 requires access past Moneybags.
-Desert Ruins: Gem 128 requires access past Moneybags.
-Desert Ruins: Gem 129 requires access past Moneybags.
-Desert Ruins: Gem 130 requires access past Moneybags.
-Desert Ruins: Gem 131 requires access past Moneybags.
-Desert Ruins: Gem 132 requires access past Moneybags.
-Desert Ruins: Gem 133 requires access past Moneybags.
-Desert Ruins: Gem 134 requires access past Moneybags.
-Desert Ruins: Gem 135 requires access past Moneybags.
-Desert Ruins: Gem 136 requires access past Moneybags.
-Desert Ruins: Gem 137 requires access past Moneybags.
-Desert Ruins: Gem 138 requires access past Moneybags.
-Desert Ruins: Gem 139 requires access past Moneybags.
-Desert Ruins: Gem 140 requires access past Moneybags.
-Desert Ruins: Gem 141 requires access past Moneybags.
-Desert Ruins: Gem 142 requires access past Moneybags.
-Desert Ruins: Gem 143 requires access past Moneybags.
-Desert Ruins: Gem 144 requires access past Moneybags.
+Charmed Ridge: Gem 109 requires the Fireball powerup.
+Charmed Ridge: Gem 110 requires the Fireball powerup.
+Crystal Islands: Gem 39 requires the Superfly powerup.
+Crystal Islands: Gem 40 requires the Superfly powerup.
+Crystal Islands: Gem 41 requires the Superfly powerup.
+Crystal Islands: Gem 42 requires the Superfly powerup.
+Crystal Islands: Gem 43 requires the Superfly powerup.
+Crystal Islands: Gem 44 requires the Superfly powerup.
+Crystal Islands: Gem 45 requires the Superfly powerup.
+Crystal Islands: Gem 46 requires the Superfly powerup.
+Crystal Islands: Gem 47 requires the Superfly powerup.
+Crystal Islands: Gem 50 requires the Superfly powerup.
+Crystal Islands: Gem 51 requires the Superfly powerup.
+Crystal Islands: Gem 52 requires the Superfly powerup.
+Crystal Islands: Gem 54 requires the Superfly powerup.
+Crystal Islands: Gem 55 requires the Superfly powerup.
+Crystal Islands: Gem 56 requires the Superfly powerup.
+Crystal Islands: Gem 61 requires the Superfly powerup.
+Crystal Islands: Gem 62 requires the Superfly powerup.
+Crystal Islands: Gem 63 requires the Superfly powerup.
+Crystal Islands: Gem 64 requires the Superfly powerup.
+Crystal Islands: Gem 65 requires the Superfly powerup.
+Crystal Islands: Gem 66 requires the Superfly powerup.
+Crystal Islands: Gem 67 requires the Superfly powerup.
+Crystal Islands: Gem 68 requires the Superfly powerup.
+Crystal Islands: Gem 69 requires the Superfly powerup.
 Dino Mines: Gem 114 requires Agent 9.
 Dino Mines: Gem 115 requires Agent 9.
 Dino Mines: Gem 116 requires Agent 9.
