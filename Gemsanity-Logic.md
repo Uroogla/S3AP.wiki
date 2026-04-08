@@ -55,6 +55,7 @@ Sunny Villa: Gem 151 requires Sheila.
 Sunny Villa: Gem 152 requires Sheila.
 Sunny Villa: Gem 153 requires Sheila.
 Sunny Villa: Gem 154 requires Sheila.
+Sunny Villa: Gem 155 requires Sheila.
 Cloud Spires: Gem 1 requires access beyond Moneybags.
 Cloud Spires: Gem 2 requires access beyond Moneybags.
 Cloud Spires: Gem 8 requires access beyond Moneybags.
@@ -487,8 +488,6 @@ Lost Fleet: Gem 156 requires the Invincibility powerup.
 Lost Fleet: Gem 157 requires the Invincibility powerup.
 Lost Fleet: Gem 158 requires the Invincibility powerup.
 Lost Fleet: Gem 159 requires the Invincibility powerup.
-Lost Fleet: Gem 159 requires the Invincibility powerup.
-Lost Fleet: Gem 160 requires the Invincibility powerup.
 Lost Fleet: Gem 160 requires the Invincibility powerup.
 Lost Fleet: Gem 161 requires the Invincibility powerup.
 Lost Fleet: Gem 162 requires the Invincibility powerup.
